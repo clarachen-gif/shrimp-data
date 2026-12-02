@@ -1,4 +1,4 @@
-# VC & Research Daily Fetch — 2026-12-01
+# VC & Research Daily Fetch — 2026-12-02
 
 ## RSS Feeds (全文)
 
@@ -322,8 +322,8 @@ Stitch
 , using technology they retained in the RJMetrics acquisition. In just two years, they netted a far be
 
 - [How Superhuman Built an Engine to Find Product Market Fit](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/)
-- [Radical Candor — The Surprising Secret to Being a Good Boss](https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss/)
 - [‘Give Away Your Legos’ and Other Commandments for Scaling Startups](https://review.firstround.com/give-away-your-legos-and-other-commandments-for-scaling-startups/)
+- [From 0 to $1B - Slack's Founder Shares Their Epic Launch Strategy](https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/)
 - [View all articles](https://review.firstround.com/articles/)
 - [The 25 Micro-Habits of High-Impact Managers](https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/)
 
