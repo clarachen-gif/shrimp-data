@@ -1,35 +1,35 @@
-# CFTC Positioning — 2026-11-24
+# CFTC Positioning — 2026-12-01
 
 ## Equity
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| S&P 500 | -232,437 | 1.6 | +2,541 |  |  |
-| Nasdaq 100 | -8,937 | 1.2 | +1,991 |  |  |
-| Russell 2000 | -8,539 | 1.6 | +33,814 | Long Squeeze |  |
+| S&P 500 | -248,360 | 1.2 | -15,923 | Long Unwind |  |
+| Nasdaq 100 | -18,061 | 0.8 | -9,124 |  |  |
+| Russell 2000 | -31,168 | 0.9 | -22,629 |  |  |
 
 ## Bonds
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| UST 2Y | -1,144,896 | 2.2 | +143,999 |  | Crowded Long |
-| UST 10Y | -2,566,916 | -0.5 | -84,473 | Short Build |  |
+| UST 2Y | -1,174,419 | 2.0 | -29,523 |  |  |
+| UST 10Y | -2,468,464 | -0.6 | +98,452 |  |  |
 
 ## FX
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| EUR/USD | -56,223 | -1.5 | +20,364 | Long Squeeze |  |
-| JPY/USD | -7,682 | 1.1 | +16,108 |  |  |
-| GBP/USD | 26,908 | -0.5 | -1,882 |  |  |
-| Bitcoin | -2,709 | 0.6 | +4,448 |  |  |
+| EUR/USD | -62,701 | -1.6 | -6,478 |  |  |
+| JPY/USD | -25,512 | 0.7 | -17,830 | Long Unwind |  |
+| GBP/USD | 20,693 | -1.0 | -6,215 |  |  |
+| Bitcoin | -1,761 | 0.7 | +948 |  |  |
 
 ## Energy
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| WTI Crude | 11,914 | -1.4 | -3,900 |  |  |
-| Natural Gas | -240,300 | -3.0 | -28,755 |  | EXTREME SHORT |
+| WTI Crude | 11,962 | -1.3 | +48 |  |  |
+| Natural Gas | -250,649 | -3.0 | -10,349 |  | EXTREME SHORT |
 
 ## Metals
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| Gold | 101,411 | -0.3 | -1,531 |  |  |
-| Silver | -915 | -2.1 | -2,195 |  | Crowded Short |
-| Copper | 23,581 | -0.7 | -5,111 |  |  |
+| Gold | 92,294 | -0.4 | -9,117 | Short Build |  |
+| Silver | -1,137 | -2.1 | -222 |  | Crowded Short |
+| Copper | 18,341 | -0.8 | -5,240 |  |  |
