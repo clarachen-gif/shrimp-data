@@ -1,4 +1,4 @@
-# VC & Research Daily Fetch — 2026-12-06
+# VC & Research Daily Fetch — 2026-12-07
 
 ## RSS Feeds (全文)
 
@@ -20,12 +20,6 @@
 - Link: https://www.sequoiacap.com/article/partnering-with-rangeview-the-foundry-of-the-future
 - Date: Wed, 02 Dec 2026 00:00:00 -0000
 - Author: Liam Corrigan and Shaun Maguire
-
-
-**Partnering With Nuvacore: The CPU for the AI Era**
-- Link: https://www.sequoiacap.com/article/partnering-with-nuvacore-the-cpu-for-the-ai-era
-- Date: Mon, 30 Nov 2026 00:00:00 -0000
-- Author: Konstantine Buhler
 
 ### Elad Gil
 
