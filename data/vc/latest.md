@@ -1,25 +1,19 @@
-# VC & Research Daily Fetch — 2026-12-08
+# VC & Research Daily Fetch — 2026-12-09
 
 ## RSS Feeds (全文)
 
 ### Sequoia Capital
 
+**Partnering with Valkai: Closing the Gap Between Discovery and Patients**
+- Link: https://www.sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients
+- Date: Wed, 09 Dec 2026 00:00:00 -0000
+- Author: Alfred Lin and David Cahn
+
+
 **Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem**
 - Link: https://www.sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem
 - Date: Fri, 04 Dec 2026 00:00:00 -0000
 - Author: Konstantine Buhler and Liam Corrigan
-
-
-**Partnering with Ora: The Agentic Web**
-- Link: https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web
-- Date: Wed, 02 Dec 2026 00:00:00 -0000
-- Author: Dean Meyer and Julien Bek
-
-
-**Partnering with Rangeview: The Foundry of the Future**
-- Link: https://www.sequoiacap.com/article/partnering-with-rangeview-the-foundry-of-the-future
-- Date: Wed, 02 Dec 2026 00:00:00 -0000
-- Author: Liam Corrigan and Shaun Maguire
 
 ### Elad Gil
 
@@ -388,6 +382,20 @@ Although it may feel counterintuitive to turn down investment
 - [NewsCircle Goes Public — Congratulations!](https://www.cnbc.com/2025/06/05/stablecoin-issuer-circle-soars-in-nyse-debut-after-pricing-ipo-above-expected-range.html)
 
 ### Kleiner Perkins
+- [LiteLLM: The World’s Most Popular AI Gateway](https://www.kleinerperkins.com/perspectives/litellm-the-worlds-most-popular-ai-gateway-2/)
+
+> **摘要:** Perspectives
+LiteLLM: The World’s Most Popular AI Gateway
+December 8, 2026
+By
+Aditya Naganath
+The economics of enterprise software are changing. Historically, software spend scaled with headcount. In the age of agents, spend scales with the amount of intelligence a business consumes.
+At the same time, enterprises are moving away from betting on a single model vendor. The best model for a given task changes every few weeks, and applications are increasingly consuming intelligence across proprietary models, open-source models, cloud providers, and private compute.
+As AI spend becomes one of the largest line items in the enterprise, we believe every company will need a control plane to route, meter, and govern every AI call.
+Enter LiteLLM.
+Founded by Krrish Dholakia and Ishaan Jaffer, LiteLLM is the open-source switchboard for AI. One line of code lets any application talk to hundreds of models from providers like OpenAI, Anthropic, Google, and AWS. What started as a simple abstraction for developers has become a critical piece of enterprise AI infrastructure, giving companies granular visibility into AI spend, control over who can access which models, and the ability to route workloads based on cost, performance, and reliability.
+What’s remarkable about Krrish and Ishaan is that they built a tool developers download tens of millions of times a month before they ever hired a salesperson or raised more than $3M in venture capital. Today, LiteLLM has amassed more than 60,000 GitHu
+
 - [Isomorphic Labs: Engineering Biology with AI](https://www.kleinerperkins.com/perspectives/isomorphic-labs-engineering-biology-with-ai/)
 
 > **摘要:** Perspectives
@@ -415,18 +423,8 @@ Today, Etched has working silicon and systems, and more than $1 billion in signe
 Last month, Jane Street became the first customer to take delivery of an Etched rack and is already running production workloads. Jane Street operates some of the most technically demanding infrastructure in financial markets, where performance, reliability, and latency are fundamental 
 
 - [K2 Space: Building Bigger](https://www.kleinerperkins.com/perspectives/k2-space-building-bigger-2/)
-
-> **摘要:** Perspectives
-K2 Space: Building Bigger
-July 30, 2026
-By
-Lucas Oliveira
-For the last decade, the satellite industry chased affordability, and the consensus was that smaller satellites were the only way to achieve it. The problem is that every mission in space comes down to three things, power, aperture, and mass; smaller satellites meant lower throughput communications, less capable sensing, and little room for compute. Four years ago, Karan & Neel Kunjur took the contrarian bet that the future was building bigger, convinced that the most important missions in space would demand more of all three, and that with the right engineering, bigger was not synonymous with prohibitively expensive. They founded K2 to produce the largest, highest-power satellites that have ever existed, at scale.
-Delivering on this vision meant conquering countless engineering challenges at once, including propulsion, with an electric thruster four times more powerful than anything that had ever flown; power, with giant deployable solar arrays and high-voltage systems that historically took decades and exquisite budgets to build; and radiation, hardening every circuit to survive the higher orbits where small satellites can’t operate. Satellites of this class demand extreme vertical integration, so K2 built nearly every subsystem in-house. This March, all of them flew together for the first time. K2 launched Gravitas, one of the largest and highest-power commercial satellites ever flown. Mission success. 
-
 - [CuspAI: A search engine for materials that don’t exist yet](https://www.kleinerperkins.com/perspectives/cuspai-a-search-engine-for-materials-that-dont-exist-yet/)
 - [TerraFirma: Built for Earth, Bound for Mars](https://www.kleinerperkins.com/perspectives/terrafirma-built-for-earth-bound-for-mars/)
-- [Sail: The Inference Platform for Long-Horizon Agents](https://www.kleinerperkins.com/perspectives/sail-the-inference-platform-for-long-horizon-agents/)
 - [Kleiner Perkins Fellows](https://www.kleinerperkins.com/fellows/)
 
 
