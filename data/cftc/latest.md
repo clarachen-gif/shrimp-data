@@ -1,35 +1,35 @@
-# CFTC Positioning — 2026-12-01
+# CFTC Positioning — 2026-12-08
 
 ## Equity
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| S&P 500 | -248,360 | 1.2 | -15,923 | Long Unwind |  |
-| Nasdaq 100 | -18,061 | 0.8 | -9,124 |  |  |
-| Russell 2000 | -31,168 | 0.9 | -22,629 |  |  |
+| S&P 500 | -228,878 | 1.6 | +19,482 |  |  |
+| Nasdaq 100 | -830 | 1.6 | +17,231 | Short Cover |  |
+| Russell 2000 | -30,029 | 0.9 | +1,139 |  |  |
 
 ## Bonds
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| UST 2Y | -1,174,419 | 2.0 | -29,523 |  |  |
-| UST 10Y | -2,468,464 | -0.6 | +98,452 |  |  |
+| UST 2Y | -1,123,673 | 2.0 | +50,746 |  | Crowded Long |
+| UST 10Y | -2,617,385 | -0.9 | -148,921 | Short Build |  |
 
 ## FX
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| EUR/USD | -62,701 | -1.6 | -6,478 |  |  |
-| JPY/USD | -25,512 | 0.7 | -17,830 | Long Unwind |  |
-| GBP/USD | 20,693 | -1.0 | -6,215 |  |  |
-| Bitcoin | -1,761 | 0.7 | +948 |  |  |
+| EUR/USD | -81,580 | -2.1 | -18,879 | Long Unwind | Crowded Short |
+| JPY/USD | -644 | 1.2 | +24,868 | Long Squeeze |  |
+| GBP/USD | 7,144 | -1.6 | -13,549 | Long Unwind |  |
+| Bitcoin | -2,904 | 0.8 | -1,143 |  |  |
 
 ## Energy
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| WTI Crude | 11,962 | -1.3 | +48 |  |  |
-| Natural Gas | -250,649 | -3.0 | -10,349 |  | EXTREME SHORT |
+| WTI Crude | -5,920 | -1.6 | -17,882 | Short Build |  |
+| Natural Gas | -257,478 | -3.1 | -6,829 |  | EXTREME SHORT |
 
 ## Metals
 | Asset | Net | Z-Score | W/W Chg | Flow | Crowding |
 |-------|-----|---------|---------|------|----------|
-| Gold | 92,294 | -0.4 | -9,117 | Short Build |  |
-| Silver | -1,137 | -2.1 | -222 |  | Crowded Short |
-| Copper | 18,341 | -0.8 | -5,240 |  |  |
+| Gold | 98,851 | -0.2 | +6,557 |  |  |
+| Silver | -3,400 | -2.3 | -2,263 |  | Crowded Short |
+| Copper | 23,426 | -0.7 | +5,085 |  |  |
