@@ -1,4 +1,4 @@
-# VC & Research Daily Fetch — 2026-12-15
+# VC & Research Daily Fetch — 2026-12-16
 
 ## RSS Feeds (全文)
 
@@ -8,12 +8,6 @@
 - Link: https://www.sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier
 - Date: Thu, 10 Dec 2026 00:00:00 -0000
 - Author: Sonali Singh and Andrew Reed
-
-
-**Partnering with Valkai: Closing the Gap Between Discovery and Patients**
-- Link: https://www.sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients
-- Date: Wed, 09 Dec 2026 00:00:00 -0000
-- Author: Alfred Lin and David Cahn
 
 ### Elad Gil
 _今日无新文章_
@@ -376,7 +370,7 @@ Today, Etched has working silicon and systems, and more than $1 billion in signe
 Last month, Jane Street became the first customer to take delivery of an Etched rack and is already running production workloads. Jane Street operates some of the most technically demanding infrastructure in financial markets, where performance, reliability, and latency are fundamental 
 
 - [K2 Space: Building Bigger](https://www.kleinerperkins.com/perspectives/k2-space-building-bigger-2/)
-- [CuspAI: A search engine for materials that don’t exist yet](https://www.kleinerperkins.com/perspectives/cuspai-a-search-engine-for-materials-that-dont-exist-yet/)
+- [CuspAI: A Search Engine for Materials That Don’t Exist Yet](https://www.kleinerperkins.com/perspectives/cuspai-a-search-engine-for-materials-that-dont-exist-yet/)
 - [TerraFirma: Built for Earth, Bound for Mars](https://www.kleinerperkins.com/perspectives/terrafirma-built-for-earth-bound-for-mars/)
 - [Kleiner Perkins Fellows](https://www.kleinerperkins.com/fellows/)
 
