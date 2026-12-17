@@ -1,13 +1,13 @@
-# VC & Research Daily Fetch — 2026-12-16
+# VC & Research Daily Fetch — 2026-12-17
 
 ## RSS Feeds (全文)
 
 ### Sequoia Capital
 
-**Partnering with Tacit Labs: Advancing the Scientific Frontier**
-- Link: https://www.sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier
-- Date: Thu, 10 Dec 2026 00:00:00 -0000
-- Author: Sonali Singh and Andrew Reed
+**Building at Cyera Speed**
+- Link: https://www.sequoiacap.com/article/building-at-cyera-speed
+- Date: Wed, 16 Dec 2026 00:00:00 -0000
+- Author: by Harry Spitzer
 
 ### Elad Gil
 _今日无新文章_
