@@ -1,4 +1,4 @@
-# VC & Research Daily Fetch — 2026-12-17
+# VC & Research Daily Fetch — 2026-12-18
 
 ## RSS Feeds (全文)
 
@@ -10,7 +10,40 @@
 - Author: by Harry Spitzer
 
 ### Elad Gil
-_今日无新文章_
+
+**AI 10X in 2027**
+- Link: https://blog.eladgil.com/p/ai-10x-in-2027
+- Date: Thu, 17 Dec 2026 20:26:28 GMT
+- Author: Elad Gil
+
+Everything continues to accelerate in AI. We are in a period of deep turbulence in tech where nothing seems certain. Each week brings huge changes, and
+each year feels like 2 or 3 years in a normal cycle
+. Events or capabilities from a year ago (
+Claude Opus 4.5
+was 1 year ago!) feel like a different era. Companies are
+adding a billion in revenue from nothing in two years
+and most of the world has not really felt any impact from AI.
+Math underwent its
+own inflection
+. Biology is shifting (but will take longer due to regulation and the wet lab meat world). Cool early things are happening in
+robotics
+. A weak form of RSI increasingly here.
+This is a special time.
+Some thoughts and predictions below, many of which will be wrong given the pace of change and raw uncertainty of the moment.  LFG!
+(ASIDE: I left somethings sparse due to lack of time and sleep. Had lots of graphs and charts planned haha)
+Ramp into the singularity
+November 2025 was arguably one of the most important moments in tech history. With the Anthropic model drop of
+Claude Opus 4.5
+and its coding capabilities, the agentic era, RSI etc crystalized as priorities for much of the diffusion ecosystem. This will take years or a decade to fully diffuse and propagate but the moment should not be understated. Other major events before that of course include OpenAI’s
+launch of ChatGPT
+and
+o1 reasoning models
+.
+2027 should similarly be a big (even bigger) year
+AI exponent. Communication & diffusion are linear, capability growth is exponential. 2 gaps are created
+AI capabilities are compounding on an exponent. Communication of AI is linear-ish and propagates via traditional media and word of mouth. Diffusion of AI is even slower. This creates the lag between the labs, the rest of AI companies, and the rest of the world. Two gaps are created:
+Understanding gap.
+The world is increasingly behind on its understanding of what AI can really do and what it means. The labs are 6 months ahead rest of Bay Area AI, which is 
 
 ### Fred Wilson (AVC)
 _今日无新文章_
@@ -268,17 +301,6 @@ Why old-school sales work still wins in the AI era | Graham Moreno (Head of GTM,
 Why founders should bet on first-time executives | Praveer Melwani (CFO, Figma)
 Why gre
 
-- [“AI-Powered” Isn’t a Position](https://review.firstround.com/positioning-playbook-for-ai-products/)
-
-> **摘要:** A lot has changed since
-Arielle Jackson
-(First Round’s Head of Brand and Product Marketing) wrote her first Review article in 2015 on
-positioning your startup
-. For over 10 years, she’s helped hundreds of First Round founders with early positioning, brand identity, launch communications and marketing hiring — and while many of the fundamentals remain, her advice the last couple years has shifted as AI changes how companies do all of these things.
-So we brought Jackson back to unpack what positioning looks like in the age of AI, and the unique advantage it gives companies when product differentiators can evaporate overnight. You can’t just ship “AI-powered” on your website (like you could, maybe even a year ago). Positioning and brand are the result of thoughtful choices founders must reinforce and continually update. With that, we’ll pass it to Jackson.
-For decades, Silicon Valley operated on the assumption that the best product wins. But now models are shared, infrastructure is abstracted, and products that once required years of engineering work can launch in six days or six hours.
-For the last couple of years, founders have been able to get away with simply using AI as their differentiator because slapping “AI” onto an existing category felt like something entirely new: "AI-powered provider credentialing," "AI communications for car dealerships," "AI agents for customs brokers.” The novelty made buyers pay attention. The problem is that "AI-powered X" stops being a positio
-
 - [This Founder Built Startups in 2008, 2016 and 2018. Here’s What He’s Learned About Resiliency](https://review.firstround.com/this-founder-built-startups-in-2008-2016-and-2018-heres-what-hes-learned-about-resiliency/)
 
 > **摘要:** On a rainy September day back in 2008,
@@ -301,8 +323,37 @@ Stitch
 , using technology they retained in the RJMetrics acquisition. In just two years, they netted a far be
 
 - [How Superhuman Built an Engine to Find Product Market Fit](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/)
+
+> **摘要:** Loading the
+Elevenlabs Text to Speech
+AudioNative Player...
+This article is by
+Rahul Vohra
+, the founder and CEO of
+Superhuman
+— a startup building the fastest email experience in the world.
+We’ve all heard that product-market fit drives startup success — and that the lack thereof is what’s lurking behind almost every failure.
+For founders, achieving product-market fit is an obsession from day one. It’s both the hefty hurdle we’re racing to clear and the festering fear keeping us up at night, worried that we’ll never make it. But when it comes to understanding what product-market fit
+really
+is and
+how
+to get there, most of us quickly realize that there isn’t a battle-tested approach.
+In the summer of 2017, I was waist-deep in my search for a way to find product-market fit for my startup,
+Superhuman
+. Turning to the classic blog posts and seminal thought pieces, a few observations stuck out to me. Y Combinator founder Paul Graham described product-market fit as when you’ve
+made something that people want
+, while Sam Altman
+characterized
+it as when users spontaneously tell other people to use your product. But of course, the most cited description comes from this passage in Marc Andreessen’s 2007
+blog post
+:
+“You can always feel when product-market fit is
+not
+happening. The customers aren't quite getting value out of the product, word of mouth isn't spreading, usage isn't growing that fast, press reviews are kind of ‘blah,’ the sales cycle takes too long, and lots of deals neve
+
 - [Radical Candor — The Surprising Secret to Being a Good Boss](https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss/)
 - [‘Give Away Your Legos’ and Other Commandments for Scaling Startups](https://review.firstround.com/give-away-your-legos-and-other-commandments-for-scaling-startups/)
+- [From 0 to $1B - Slack's Founder Shares Their Epic Launch Strategy](https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/)
 - [View all articles](https://review.firstround.com/articles/)
 - [The 25 Micro-Habits of High-Impact Managers](https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/)
 
