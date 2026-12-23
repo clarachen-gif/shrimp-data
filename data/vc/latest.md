@@ -1,13 +1,9 @@
-# VC & Research Daily Fetch — 2026-12-22
+# VC & Research Daily Fetch — 2026-12-23
 
 ## RSS Feeds (全文)
 
 ### Sequoia Capital
-
-**Building at Cyera Speed**
-- Link: https://www.sequoiacap.com/article/building-at-cyera-speed
-- Date: Wed, 16 Dec 2026 00:00:00 -0000
-- Author: by Harry Spitzer
+_今日无新文章_
 
 ### Elad Gil
 
