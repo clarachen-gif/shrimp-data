@@ -1,4 +1,4 @@
-# VC & Research Daily Fetch — 2026-12-24
+# VC & Research Daily Fetch — 2026-12-25
 
 ## RSS Feeds (全文)
 
@@ -6,40 +6,7 @@
 _今日无新文章_
 
 ### Elad Gil
-
-**AI 10X in 2027**
-- Link: https://blog.eladgil.com/p/ai-10x-in-2027
-- Date: Thu, 17 Dec 2026 20:26:28 GMT
-- Author: Elad Gil
-
-Everything continues to accelerate in AI. We are in a period of deep turbulence in tech where nothing seems certain. Each week brings huge changes, and
-each year feels like 2 or 3 years in a normal cycle
-. Events or capabilities from a year ago (
-Claude Opus 4.5
-was 1 year ago!) feel like a different era. Companies are
-adding a billion in revenue from nothing in two years
-and most of the world has not really felt any impact from AI.
-Math underwent its
-own inflection
-. Biology is shifting (but will take longer due to regulation and the wet lab meat world). Cool early things are happening in
-robotics
-. A weak form of RSI increasingly here.
-This is a special time.
-Some thoughts and predictions below, many of which will be wrong given the pace of change and raw uncertainty of the moment.  LFG!
-(ASIDE: I left somethings sparse due to lack of time and sleep. Had lots of graphs and charts planned haha)
-Ramp into the singularity
-November 2025 was arguably one of the most important moments in tech history. With the Anthropic model drop of
-Claude Opus 4.5
-and its coding capabilities, the agentic era, RSI etc crystalized as priorities for much of the diffusion ecosystem. This will take years or a decade to fully diffuse and propagate but the moment should not be understated. Other major events before that of course include OpenAI’s
-launch of ChatGPT
-and
-o1 reasoning models
-.
-2027 should similarly be a big (even bigger) year
-AI exponent. Communication & diffusion are linear, capability growth is exponential. 2 gaps are created
-AI capabilities are compounding on an exponent. Communication of AI is linear-ish and propagates via traditional media and word of mouth. Diffusion of AI is even slower. This creates the lag between the labs, the rest of AI companies, and the rest of the world. Two gaps are created:
-Understanding gap.
-The world is increasingly behind on its understanding of what AI can really do and what it means. The labs are 6 months ahead rest of Bay Area AI, which is 
+_今日无新文章_
 
 ### Fred Wilson (AVC)
 _今日无新文章_
@@ -347,9 +314,9 @@ blog post
 not
 happening. The customers aren't quite getting value out of the product, word of mouth isn't spreading, usage isn't growing that fast, press reviews are kind of ‘blah,’ the sales cycle takes too long, and lots of deals neve
 
-- [Radical Candor — The Surprising Secret to Being a Good Boss](https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss/)
 - [‘Give Away Your Legos’ and Other Commandments for Scaling Startups](https://review.firstround.com/give-away-your-legos-and-other-commandments-for-scaling-startups/)
 - [From 0 to $1B - Slack's Founder Shares Their Epic Launch Strategy](https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/)
+- [The 39 Best Pieces of Sales Advice You’ll Hear This Year](https://review.firstround.com/the-39-best-pieces-of-sales-advice-youll-hear-this-year/)
 - [View all articles](https://review.firstround.com/articles/)
 - [The 25 Micro-Habits of High-Impact Managers](https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/)
 
