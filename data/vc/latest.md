@@ -264,27 +264,6 @@ Why old-school sales work still wins in the AI era | Graham Moreno (Head of GTM,
 Why founders should bet on first-time executives | Praveer Melwani (CFO, Figma)
 Why gre
 
-- [This Founder Built Startups in 2008, 2016 and 2018. Here’s What He’s Learned About Resiliency](https://review.firstround.com/this-founder-built-startups-in-2008-2016-and-2018-heres-what-hes-learned-about-resiliency/)
-
-> **摘要:** On a rainy September day back in 2008,
-Bob Moore
-took the plunge. He and his coworker
-Jake Stein
-quit their day jobs to start
-RJMetrics
-, a new company in the data analytics space. While their prospects seemed bright, their timing could have been better — three days later, Lehman Brothers collapsed.
-Their startup set out on a journey with just about everything working against it: inexperienced first-time founders, a crushing economic environment and a big bet on where the industry was heading. The path was twisty and full of challenges, but by 2016 the duo had amassed hundreds of customers and RJMetrics was scooped up by
-Magento
-.
-“But as exits go, it was more of a base hit than a home run,” says Moore. “The most valuable thing we took away from RJMetrics was the muscle of how to fight hard and the painful lessons that came from surviving a turbulent environment — only to later lose the long game. Take our old competitor
-Looker, which got acquired by Google
-last summer for $2.6 billion. They ate our lunch, even though we had a four-year head start.” (For more of the nitty-gritty details on where things went south in their battle against Looker, check out Moore’s
-excellent post-mortem post
-from a few months back.)
-That’s a mistake Moore vowed not to make again. Equipped with a sharper vision and nearly a decade of experience, he and Stein spun off their second company,
-Stitch
-, using technology they retained in the RJMetrics acquisition. In just two years, they netted a far be
-
 - [How Superhuman Built an Engine to Find Product Market Fit](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/)
 
 > **摘要:** Loading the
@@ -314,9 +293,21 @@ blog post
 not
 happening. The customers aren't quite getting value out of the product, word of mouth isn't spreading, usage isn't growing that fast, press reviews are kind of ‘blah,’ the sales cycle takes too long, and lots of deals neve
 
+- [The Tenets of A/B Testing from Duolingo’s Master Growth Hacker](https://review.firstround.com/the-tenets-of-a-b-testing-from-duolingos-master-growth-hacker/)
+
+> **摘要:** Gina Gotthilf
+, VP of Growth at language education platform
+Duolingo
+, is reluctant to spill one of her favorite A/B tests, but it’s too good not to share. “You know that little red dot on your app icon that indicates there’s something new, or something unresolved? That led to a six percent increase in our DAUs. It was six lines of code. I think it took about twenty minutes. And then our V2 for the dot brought an additional 1.6% increase in DAUs,” she says.
+There are a lot of lessons packed into that anecdote: You can’t predict what’s going to move the needle. Optimizing a product is always a mix of the grand and the granular. But it’s the fact that Gotthilf has these stats at her fingertips that’s most telling. A master growth marketer, she knows the most important lesson of all: anything you send out to your users — even a dot — yields valuable data. So test it all, internalize every number, and use those results to inform what you do next.
+By assiduously testing every notification, app screen and line of copy — Gotthilf’s team alone is always running at least five A/B tests — she has overseen Duolingo’s growth as the company’s exploded from 3 million to 200 million users.
+In this exclusive interview, Gotthilf examines the four A/B tests that have been most crucial to that growth. She shares the lessons and cautionary tales she’s gathered from each experiment — and the tenets born from them. Let’s begin.
+Four A/B Tests To Move Forward On
+We asked Gotthilf to walk us through
+
+- [Radical Candor — The Surprising Secret to Being a Good Boss](https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss/)
 - [‘Give Away Your Legos’ and Other Commandments for Scaling Startups](https://review.firstround.com/give-away-your-legos-and-other-commandments-for-scaling-startups/)
 - [From 0 to $1B - Slack's Founder Shares Their Epic Launch Strategy](https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/)
-- [The 39 Best Pieces of Sales Advice You’ll Hear This Year](https://review.firstround.com/the-39-best-pieces-of-sales-advice-youll-hear-this-year/)
 - [View all articles](https://review.firstround.com/articles/)
 - [The 25 Micro-Habits of High-Impact Managers](https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/)
 
