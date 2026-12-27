@@ -1,4 +1,4 @@
-# VC & Research Daily Fetch — 2026-12-26
+# VC & Research Daily Fetch — 2026-12-27
 
 ## RSS Feeds (全文)
 
